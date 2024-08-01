@@ -1,4 +1,4 @@
-# Making Scripts 101
+**Making Scripts 101**
 This page will teach you how to make scripts for PS's SMD tools.
 ## What are scripts
 Scripts are specialised text files that tells the program to perform a user-defined function, this is useful for automating tasks that would otherwise have to be done manually, such as renaming duplicate material pointers (see blender_name_fix.txt for an example of that). This system is incredibly customisable and, best of all, easy to utilise once you figure out how to make them yourself!
