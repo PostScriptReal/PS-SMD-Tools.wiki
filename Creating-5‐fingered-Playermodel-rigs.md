@@ -14,6 +14,7 @@ Do this as many times as you need for both hands. Once that's done, rig the mode
 ![Finger Rig Reference](https://github.com/PostScriptReal/PS-SMD-Tools/blob/main/wiki_images/sven_gordon.gif?raw=true)
 
 Once everything is done, go over to the export section of Blender Source Tools. You want your model and all animations to be re-exported to have the edited armature, otherwise you'll encounter errors. To export all animations, select the animations object, this opens up a sub-menu where you can select the option "Action Filter", bringing up a text input box. In the text box, type in an asterisk, this tells BST to export all animations at once, you can then click the export button to export your animations.
+
 ![Animation Export Guide](https://github.com/PostScriptReal/PS-SMD-Tools/blob/main/wiki_images/export_all_anims.png?raw=true)
 
 After exporting your model and animations, you can then run the program. When the program opens, you want to click on the folder option next to the path input box and select the folder containing all the animations of your model:
