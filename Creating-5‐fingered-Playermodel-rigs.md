@@ -3,11 +3,14 @@ Have you ever had issues with rigging fingers in your playermodels, resulting in
 **It is recommended that this should be done after your playermodel is in a near-complete state as the changes the tool makes to your animations won't be recognized by Blender unless you re-import them. This tutorial also assumes you know 3D model skinning and rigging**
 
 To start, open up the save of your model in Blender and select the armature. If you don't know how to properly edit GoldSRC playermodel armatures, don't worry as this tutorial will cover this as well.
+
 ![Blender Preview](https://github.com/PostScriptReal/PS-SMD-Tools/blob/main/wiki_images/Blender_preview.png?raw=true)
 Go into edit mode and select either the Bip01 R Finger1 bones or Bip01 L Finger1 bones and duplicate them, make sure they are parented properly (Finger1 to the respective hand bone, Finger11 to Finger1 and Finger 12 to Finger11) and position them to the finger joint you want. Rename those bones to follow this naming convention:
+
 ![Finger Bone Reference Image](https://github.com/PostScriptReal/PS-SMD-Tools/blob/main/wiki_images/Finger_bone_reference.png?raw=true)
 
 Do this as many times as you need for both hands. Once that's done, rig the model's fingers to use each new finger bone you've created, following this style:
+
 ![Finger Rig Reference](https://github.com/PostScriptReal/PS-SMD-Tools/blob/main/wiki_images/sven_gordon.gif?raw=true)
 
 Once everything is done, go over to the export section of Blender Source Tools. You want your model and all animations to be re-exported to have the edited armature, otherwise you'll encounter errors. To export all animations, select the animations object, this opens up a sub-menu where you can select the option "Action Filter", bringing up a text input box. In the text box, type in an asterisk, this tells BST to export all animations at once, you can then click the export button to export your animations.
