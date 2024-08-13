@@ -37,12 +37,7 @@ Substring to search
 Substring to rename
 Replacement string
 ```
-```
-mode mat
-Substring to search
-Substring to rename
-Replacement string
-```
+
 ```
 mode bmp
 Material to search
