@@ -1,4 +1,4 @@
-**Welcome to PostScript's SMD Tools Wiki**
+**Welcome to the PostScript's SMD Tools Wiki**
 
 Here you will find tutorials and other helpful resources on how to use the tool
 
